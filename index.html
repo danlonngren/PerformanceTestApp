@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WPE Performance Animated</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="metrics">
+    <div>Launch Time: <span id="launchTime">–</span> ms</div>
+    <div>Page Load Time: <span id="pageLoadTime">–</span> ms</div>
+    <div>Navigation Latency: <span id="navLatency">–</span> ms</div>
+    <div>Animation Time: <span id="animTime">–</span> ms</div>
+    <div>Memory Usage: <span id="memUsage">–</span> mb</div>
+  </div>
+
+  <!-- STACK OF CAROUSEL ROWS -->
+  <div class="carousel-stack">
+    <div class="carousel-row">
+      <div class="carousel"></div>
+    </div>
+
+    <div class="carousel-row">
+      <div class="carousel"></div>
+    </div>
+
+    <div class="carousel-row">
+      <div class="carousel"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
